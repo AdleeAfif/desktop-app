@@ -43,6 +43,8 @@ It needs 64-bit Windows and Microsoft Edge WebView2, which comes with Windows 11
 
 Toolbox looks for a new version when it starts and once a day. When there is one, a yellow arrow appears on the box. Click it and choose **Update**. Toolbox checks that the update is genuine before installing it, then reopens in the same spot.
 
+To look right away, right-click the box and choose **Check for updates**.
+
 Versions before 1.11.0 can't update themselves, so download the app again.
 
 ### Remove
