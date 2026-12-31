@@ -9,18 +9,19 @@ Downloads of my small Windows apps. This repository holds only the finished prog
 ## Toolbox
 
 <p align="center">
-  <img src="images/toolbox.png" width="480" alt="An open red toolbox with five tools around it: URL to QR, Text compare, Compress, WhatsApp chat, and GitHub folder">
+  <img src="images/toolbox.png" width="480" alt="An open red toolbox with six tools around it: QRDriver, Comparer, Compressor, Converter, Concealer, and GitSaw">
 </p>
 
 A toolbox that sits on your desktop, behind your other windows. Click it and the tools pop out. Pick one and it rises out of the box, then drops back in when you close it.
 
 | Tool | What it does | Works offline |
 | --- | --- | --- |
-| **URL to QR** | Turns a link into a QR code, with an optional logo | Yes |
-| **Text compare** | Shows the lines that changed between two texts | Yes |
-| **Compress** | Makes a photo, PDF, or video smaller, or fits a video to Discord, WhatsApp, Instagram Stories, or email | Yes |
-| **WhatsApp chat** | Makes a link that opens a chat without saving the number | Yes, but the chat needs internet |
-| **GitHub folder** | Downloads one folder of a public repository as a ZIP | No |
+| **QRDriver** | Turns a link into a QR code, with an optional logo, or shows where a QR code in a picture goes before you open it | Yes |
+| **Comparer** | Shows what changed between two texts, text files, PDFs, or pictures | Yes |
+| **Compressor** | Makes a photo, PDF, or video smaller, or fits a video to Discord, WhatsApp, Instagram Stories, or email | Yes |
+| **Converter** | Changes pictures, PDFs, and videos to other formats, or joins pictures and PDFs into one PDF | Yes |
+| **Concealer** | Hides details on a photo or PDF, such as an IC or bank statement, before you share it | Yes |
+| **GitSaw** | Downloads a folder, chosen files, or a release from GitHub or GitLab | No |
 
 Everything runs on your own computer. Your files and text are not uploaded, and there is no account.
 
@@ -35,7 +36,7 @@ It needs 64-bit Windows and Microsoft Edge WebView2, which comes with Windows 11
 ### Use
 
 - **Move it:** drag the box.
-- **Compress a file quickly:** drag a photo, PDF, or video onto the box.
+- **Open files quickly:** drag them onto the box, and only the tools that can use them pop out. Drop the files on the tool you want, or drop them on the box and then click a tool.
 - **See more tools:** scroll, or click the arrows, when they don't all fit.
 - **Change it:** right-click the box for its size, its colour, starting with Windows, and exit.
 
